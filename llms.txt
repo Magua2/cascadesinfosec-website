@@ -1,0 +1,26 @@
+# Cascades Infosec Systems LLC
+
+> Cybersecurity consulting firm for small and mid-sized organizations. We assess risk, test defenses, prepare clients for compliance audits, and help them fix what we find, with plain-language reports the whole team can act on.
+
+Contact: info@cascadesinfosec.com (replies within one business day). For an active security incident, email with "URGENT" in the subject line. Website: https://cascadesinfosec.com/
+
+## Services
+
+- Risk assessments: a full review of systems, policies and vendors, ranked by business impact so clients know what to fix first.
+- Penetration testing: controlled attacks on networks, web apps and cloud accounts to show exactly how a breach could happen.
+- Compliance readiness: gap analysis and documentation support for SOC 2, HIPAA, PCI DSS and NIST CSF.
+- Network hardening: firewall, endpoint and identity configuration reviews, followed by hands-on remediation.
+- Incident response: help containing an active incident, finding the root cause, and recovering safely.
+- Security awareness training: practical sessions and phishing simulations that teach staff to spot and report threats.
+
+## How an engagement works
+
+1. Discover: learn how the business runs and map the systems and data that matter most.
+2. Assess: test controls and configurations against real-world threats and compliance needs.
+3. Report: a plain-language report with prioritized findings and a remediation plan.
+4. Strengthen: help fix the findings, then retest to confirm the gaps are closed.
+
+## Pages
+
+- [Home](https://cascadesinfosec.com/): services, approach and contact form
+- [Privacy policy](https://cascadesinfosec.com/privacy.html)
